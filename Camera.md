@@ -16,42 +16,41 @@ https://docs.opencv.org/2.4/modules/calib3d/doc/camera_calibration_and_3d_recons
 
 ## カメラ行列について
 
-$\boldsymbol{x}$:画像上の2次元座標  
+$\boldsymbol{x}$:画像上の2次元座標
+
 $$
-\\
 \boldsymbol{x}=\begin{pmatrix}
 x\\
 y\\
 1
-\end{pmatrix}\\
-\  \\
-$$  
-$\boldsymbol{X}$:3次元座標  
+\end{pmatrix}
 $$
-\\
+
+$\boldsymbol{X}$:3次元座標
+
+$$
 \boldsymbol{X}=\begin{pmatrix}
 X\\
 Y\\
 Z\\
 W
-\end{pmatrix}\\
-\  \\
-$$  
+\end{pmatrix}
+$$
 
 ピンホールカメラを用いると、3Dの点Xから画像上の点 x（どちらも同次座標で表現）への射影は
 次の式で表せる。
 $$\lambda \boldsymbol{x}=P\boldsymbol{X}=K(R|t)\boldsymbol{X}$$
 まずワールド座標系での3Dの点Xをカメラを中心とした座標系に
+
 $$
 (R|t)\boldsymbol{X}
 $$
+
 で射影する。  
 $(R|t)$は$3\times4$なのでこの射影で同次座標系ではなく、普通の座標になるっぽい  
   
   
 そして$K$で画像上の2次元座標に射影される  
-  
-
 
 $P=K(R|t)$  
 $K$:内部パラメータ  
